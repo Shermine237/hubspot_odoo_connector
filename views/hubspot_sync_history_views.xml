@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <odoo>
     <!--  Sync history tree view  -->
-    <record id="hubspot_sync_history_view_tree" model="ir.ui.view">
-        <field name="name">hubspot.sync.history.view.tree</field>
+    <record id="hubspot_sync_history_view_list" model="ir.ui.view">
+        <field name="name">hubspot.sync.history.view.list</field>
         <field name="model">hubspot.sync.history</field>
         <field name="arch" type="xml">
-            <tree string="History">
+            <list string="History">
                 <field name="res_model_id"/>
                 <field name="sync_mode"/>
                 <field name="date"/>
                 <field name="count"/>
-            </tree>
+            </list>
         </field>
     </record>
     <!--  Sync history form view  -->
@@ -43,7 +43,7 @@
         <field name="name">Hubspot Sync History</field>
         <field name="type">ir.actions.act_window</field>
         <field name="res_model">hubspot.sync.history</field>
-        <field name="view_mode">tree,form</field>
+        <field name="view_mode">list,form</field>
     </record>
     <!--  Menu for Sync History  -->
     <menuitem

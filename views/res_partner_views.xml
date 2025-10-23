@@ -17,7 +17,7 @@
         <field name="name">Contacts</field>
         <field name="type">ir.actions.act_window</field>
         <field name="res_model">res.partner</field>
-        <field name="view_mode">kanban,tree,form,activity</field>
+        <field name="view_mode">kanban,list,form,activity</field>
         <field name="domain">[('sync_mode', '=', 'import')]</field>
         <field name="help" type="html">
             <p>
@@ -30,7 +30,7 @@
         <field name="name">Contacts</field>
         <field name="type">ir.actions.act_window</field>
         <field name="res_model">res.partner</field>
-        <field name="view_mode">kanban,tree,form,activity</field>
+        <field name="view_mode">kanban,list,form,activity</field>
         <field name="domain">[('sync_mode', '=', 'export')]</field>
         <field name="help" type="html">
             <p>

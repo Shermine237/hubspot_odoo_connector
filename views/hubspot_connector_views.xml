@@ -14,12 +14,12 @@
                     <div name="button_box" position="inside">
                         <button class="oe_stat_button" type="object"
                                 name="action_connect"
-                                invisible="connection==True"
+                                invisible="connection"
                                 icon="fa-link" string="CONNECT">
                         </button>
                         <button class="oe_stat_button" type="object"
                                 name="action_connect"
-                                icon="fa-link" string="CLOSE" invisible="connection==False">
+                                icon="fa-link" string="CLOSE" invisible="not connection">
                         </button>
                     </div>
                     <div class="oe_title">
@@ -32,39 +32,39 @@
                     </div>
                     <group>
                         <group string="Authorization"
-                               invisible="connection==True">
+                               invisible="connection">
                             <field name="owner_id"/>
                             <field name="access_key"/>
                         </group>
                     </group>
                     <notebook
-                            invisible="connection==False">
+                            invisible="not connection">
                         <page string=" Sync Contacts">
                             <group>
                                 <group>
                                     <field name="export_contacts"
                                            widget="boolean_toggle"/>
                                     <field name="contacts_last_exported"
-                                           invisible="export_contacts == False"/>
+                                           invisible="not export_contacts"/>
                                     <field name="import_contacts"
                                            widget="boolean_toggle"/>
                                     <field name="contacts_last_imported"
-                                           invisible="import_contacts == False"/>
+                                           invisible="not import_contacts"/>
                                     <field name="update_odoo_contacts"
                                            widget="boolean_toggle"/>
                                     <field style="white-space: pre-wrap;"
                                            name="odoo_contact_last_updated"
-                                           invisible="update_odoo_contacts == False"/>
+                                           invisible="not update_odoo_contacts"/>
                                     <field name="update_hub_contacts"
                                            widget="boolean_toggle"/>
                                     <field name="hub_contact_last_updated"
-                                           invisible="update_hub_contacts == False"/>
+                                           invisible="not update_hub_contacts"/>
                                 </group>
                                 <group>
                                     <button name="action_contact_sync"
                                             type="object"
                                             class="btn btn-outline-dark"
-                                            invisible="export_contacts != True and import_contacts != True and update_odoo_contacts != True and update_hub_contacts != True">
+                                            invisible="not export_contacts and not import_contacts and not update_odoo_contacts and not update_hub_contacts">
                                         <span style="white-space: nowrap;">
                                             <span class="fa fa-refresh"/>
                                             <span> Sync Contacts</span>
@@ -79,25 +79,25 @@
                                     <field name="import_company"
                                            widget="boolean_toggle"/>
                                     <field name="company_last_imported"
-                                           invisible="import_company == False"/>
+                                           invisible="not import_company"/>
                                     <field name="export_company"
                                            widget="boolean_toggle"/>
                                     <field name="company_last_exported"
-                                           invisible="export_company == False"/>
+                                           invisible="not export_company"/>
                                     <field name="update_odoo_company"
                                            widget="boolean_toggle"/>
                                     <field name="odoo_company_last_updated"
-                                           invisible="update_odoo_company == False"/>
+                                           invisible="not update_odoo_company"/>
                                     <field name="update_hub_company"
                                            widget="boolean_toggle"/>
                                     <field name="hub_company_last_updated"
-                                           invisible="update_hub_company == False"/>
+                                           invisible="not update_hub_company"/>
                                 </group>
                                 <group>
                                     <button name="action_company_sync"
                                             type="object"
                                             class="btn btn-outline-dark"
-                                            invisible="export_company != True and import_company != True and update_odoo_company != True and update_hub_company != True">
+                                            invisible="not export_company and not import_company and not update_odoo_company and not update_hub_company">
                                         <span style="white-space: nowrap;">
                                             <span class="fa fa-refresh"/>
                                             <span> Sync Company</span>
@@ -112,25 +112,25 @@
                                     <field name="import_deals"
                                            widget="boolean_toggle"/>
                                     <field name="deals_last_imported"
-                                           invisible="import_deals == False"/>
+                                           invisible="not import_deals"/>
                                     <field name="export_deals"
                                            widget="boolean_toggle"/>
                                     <field name="deals_last_exported"
-                                           invisible="export_deals == False"/>
+                                           invisible="not export_deals"/>
                                     <field name="update_odoo_deals"
                                            widget="boolean_toggle"/>
                                     <field name="odoo_deal_last_updated"
-                                           invisible="update_odoo_deals == False"/>
+                                           invisible="not update_odoo_deals"/>
                                     <field name="update_hub_deals"
                                            widget="boolean_toggle"/>
                                     <field name="hub_deal_last_updated"
-                                           invisible="update_hub_deals == False"/>
+                                           invisible="not update_hub_deals"/>
                                 </group>
                                 <group>
                                     <button name="action_deal_sync"
                                             type="object"
                                             class="btn btn-outline-dark"
-                                            invisible="export_deals != True and import_deals != True and update_odoo_deals != True and update_hub_deals != True">
+                                            invisible="not export_deals and not import_deals and not update_odoo_deals and not update_hub_deals">
                                         <span style="white-space: nowrap;">
                                             <span class="fa fa-refresh"/>
                                             <span> Sync Deals</span>
@@ -149,7 +149,7 @@
         <field name="name">Hubspot Connector</field>
         <field name="type">ir.actions.act_window</field>
         <field name="res_model">hubspot.connector</field>
-        <field name="view_mode">tree,form</field>
+        <field name="view_mode">list,form</field>
     </record>
     <!--  Root Menu  -->
     <menuitem id="hubspot_connector_menu_root"

@@ -17,7 +17,7 @@
     <record id="hubspot_deals_export_action" model="ir.actions.act_window">
         <field name="name">Opportunities</field>
         <field name="res_model">crm.lead</field>
-        <field name="view_mode">kanban,tree,graph,pivot,form,calendar,activity</field>
+        <field name="view_mode">kanban,list,graph,pivot,form,calendar,activity</field>
         <field name="domain">[('sync_mode', '=', 'export')]</field>
         <field name="help" type="html">
             <p>
@@ -29,7 +29,7 @@
     <record id="hubspot_deals_import_action" model="ir.actions.act_window">
         <field name="name">Opportunities</field>
         <field name="res_model">crm.lead</field>
-        <field name="view_mode">kanban,tree,graph,pivot,form,calendar,activity</field>
+        <field name="view_mode">kanban,list,graph,pivot,form,calendar,activity</field>
         <field name="domain">[('sync_mode', '=', 'import')]</field>
         <field name="help" type="html">
             <p>
