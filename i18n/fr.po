@@ -1,0 +1,731 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* hubspot_odoo_connector
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0-20251008\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-10-23 16:37+0000\n"
+"PO-Revision-Date: 2025-10-23 16:37+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: hubspot_odoo_connector
+#: model_terms:ir.ui.view,arch_db:hubspot_odoo_connector.hubspot_connector_view_form
+msgid ""
+"<span style=\"white-space: nowrap;\">\n"
+"                                            <span class=\"fa fa-refresh\"/>\n"
+"                                            <span> Sync Company</span>\n"
+"                                        </span>"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model_terms:ir.ui.view,arch_db:hubspot_odoo_connector.hubspot_connector_view_form
+msgid ""
+"<span style=\"white-space: nowrap;\">\n"
+"                                            <span class=\"fa fa-refresh\"/>\n"
+"                                            <span> Sync Contacts</span>\n"
+"                                        </span>"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model_terms:ir.ui.view,arch_db:hubspot_odoo_connector.hubspot_connector_view_form
+msgid ""
+"<span style=\"white-space: nowrap;\">\n"
+"                                            <span class=\"fa fa-refresh\"/>\n"
+"                                            <span> Sync Deals</span>\n"
+"                                        </span>"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,field_description:hubspot_odoo_connector.field_hubspot_connector__access_key
+msgid "Access Token"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#. odoo-python
+#: code:addons/hubspot_odoo_connector/models/hubspot_connector.py:0
+msgid "Access key and owner ID are required"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model_terms:ir.ui.view,arch_db:hubspot_odoo_connector.hubspot_connector_view_form
+msgid "Authorization"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model_terms:ir.ui.view,arch_db:hubspot_odoo_connector.hubspot_connector_view_form
+msgid "CLOSE"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model_terms:ir.ui.view,arch_db:hubspot_odoo_connector.hubspot_connector_view_form
+msgid "CONNECT"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model,name:hubspot_odoo_connector.model_res_company
+msgid "Companies"
+msgstr "Sociétés"
+
+#. module: hubspot_odoo_connector
+#: model:ir.ui.menu,name:hubspot_odoo_connector.res_company_menu
+msgid "Company"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.actions.act_window,name:hubspot_odoo_connector.res_company_export_action
+#: model:ir.ui.menu,name:hubspot_odoo_connector.res_company_menu_action_export
+msgid "Company Export"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.actions.act_window,name:hubspot_odoo_connector.res_company_import_action
+#: model:ir.ui.menu,name:hubspot_odoo_connector.res_company_menu_action_import
+msgid "Company Import"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,field_description:hubspot_odoo_connector.field_hubspot_connector__company_last_exported
+msgid "Company Last Exported"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,field_description:hubspot_odoo_connector.field_hubspot_connector__company_last_imported
+msgid "Company Last Imported"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.ui.menu,name:hubspot_odoo_connector.hubspot_sync_history_menu
+msgid "Configuration"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields.selection,name:hubspot_odoo_connector.selection__hubspot_connector__state__connected
+msgid "Connected"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,field_description:hubspot_odoo_connector.field_hubspot_connector__connection
+msgid "Connection"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,field_description:hubspot_odoo_connector.field_hubspot_connector__name
+msgid "Connector Name"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model,name:hubspot_odoo_connector.model_res_partner
+msgid "Contact"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,field_description:hubspot_odoo_connector.field_hubspot_connector__contacts_last_exported
+msgid "Contact Last Exported"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,field_description:hubspot_odoo_connector.field_hubspot_connector__contacts_last_imported
+msgid "Contact Last Imported"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.actions.act_window,name:hubspot_odoo_connector.action_hubspot_contact_export
+#: model:ir.actions.act_window,name:hubspot_odoo_connector.action_hubspot_contact_import
+#: model:ir.ui.menu,name:hubspot_odoo_connector.res_partner_menu
+msgid "Contacts"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.ui.menu,name:hubspot_odoo_connector.res_partner_menu_action_export
+msgid "Contacts Export"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.ui.menu,name:hubspot_odoo_connector.res_partner_menu_action_import
+msgid "Contacts Import"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,field_description:hubspot_odoo_connector.field_hubspot_sync_history__count
+msgid "Count"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,field_description:hubspot_odoo_connector.field_hubspot_connector__create_uid
+#: model:ir.model.fields,field_description:hubspot_odoo_connector.field_hubspot_sync_history__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,field_description:hubspot_odoo_connector.field_hubspot_connector__create_date
+#: model:ir.model.fields,field_description:hubspot_odoo_connector.field_hubspot_sync_history__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.ui.menu,name:hubspot_odoo_connector.crm_lead_menu
+msgid "Deals"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.ui.menu,name:hubspot_odoo_connector.crm_lead_menu_action_export
+msgid "Deals Export"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.ui.menu,name:hubspot_odoo_connector.crm_lead_menu_action_import
+msgid "Deals Import"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,field_description:hubspot_odoo_connector.field_hubspot_connector__deals_last_exported
+msgid "Deals Last Exported"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,field_description:hubspot_odoo_connector.field_hubspot_connector__deals_last_imported
+msgid "Deals Last Imported"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields.selection,name:hubspot_odoo_connector.selection__hubspot_connector__state__disconnected
+msgid "Disconnected"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,field_description:hubspot_odoo_connector.field_crm_lead__display_name
+#: model:ir.model.fields,field_description:hubspot_odoo_connector.field_hubspot_connector__display_name
+#: model:ir.model.fields,field_description:hubspot_odoo_connector.field_hubspot_sync_history__display_name
+#: model:ir.model.fields,field_description:hubspot_odoo_connector.field_res_company__display_name
+#: model:ir.model.fields,field_description:hubspot_odoo_connector.field_res_partner__display_name
+msgid "Display Name"
+msgstr "Nom d'affichage"
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,field_description:hubspot_odoo_connector.field_hubspot_connector__export_company
+msgid "Export Company"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,field_description:hubspot_odoo_connector.field_hubspot_connector__export_contacts
+msgid "Export Contacts"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,field_description:hubspot_odoo_connector.field_hubspot_connector__export_deals
+msgid "Export Deals"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields.selection,name:hubspot_odoo_connector.selection__hubspot_sync_history__sync_mode__export
+msgid "Exported"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields.selection,name:hubspot_odoo_connector.selection__hubspot_sync_history__state__error
+msgid "Failed"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#. odoo-python
+#: code:addons/hubspot_odoo_connector/models/hubspot_connector.py:0
+msgid "Failed to connect to HubSpot: %s"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields.selection,name:hubspot_odoo_connector.selection__crm_lead__sync_mode__export
+#: model:ir.model.fields.selection,name:hubspot_odoo_connector.selection__res_company__sync_mode__export
+#: model:ir.model.fields.selection,name:hubspot_odoo_connector.selection__res_partner__sync_mode__export
+msgid "HS Exported"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields.selection,name:hubspot_odoo_connector.selection__crm_lead__sync_mode__import
+#: model:ir.model.fields.selection,name:hubspot_odoo_connector.selection__res_company__sync_mode__import
+#: model:ir.model.fields.selection,name:hubspot_odoo_connector.selection__res_partner__sync_mode__import
+msgid "HS Imported"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model_terms:ir.ui.view,arch_db:hubspot_odoo_connector.hubspot_sync_history_view_list
+msgid "History"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.ui.menu,name:hubspot_odoo_connector.hubspot_connector_menu
+msgid "HubSpot"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model,name:hubspot_odoo_connector.model_hubspot_connector
+msgid "HubSpot Connector"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,field_description:hubspot_odoo_connector.field_hubspot_connector__hub_company_last_updated
+msgid "Hubspot Company Updated"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.actions.act_window,name:hubspot_odoo_connector.hubspot_connector_action
+#: model:ir.ui.menu,name:hubspot_odoo_connector.hubspot_connector_menu_root
+msgid "Hubspot Connector"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,field_description:hubspot_odoo_connector.field_hubspot_connector__hub_contact_last_updated
+msgid "Hubspot Contacts Updated"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,field_description:hubspot_odoo_connector.field_hubspot_connector__hub_deal_last_updated
+msgid "Hubspot Deal Updated"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,field_description:hubspot_odoo_connector.field_crm_lead__hs_object_id
+#: model:ir.model.fields,field_description:hubspot_odoo_connector.field_res_company__hs_object_id
+#: model:ir.model.fields,field_description:hubspot_odoo_connector.field_res_partner__hs_object_id
+#: model:ir.model.fields,field_description:hubspot_odoo_connector.field_res_users__hs_object_id
+msgid "Hubspot ID"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,help:hubspot_odoo_connector.field_crm_lead__hs_object_id
+#: model:ir.model.fields,help:hubspot_odoo_connector.field_res_company__hs_object_id
+#: model:ir.model.fields,help:hubspot_odoo_connector.field_res_partner__hs_object_id
+#: model:ir.model.fields,help:hubspot_odoo_connector.field_res_users__hs_object_id
+msgid "Hubspot ID associated with this record."
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:res.groups,name:hubspot_odoo_connector.group_hubspot_manager
+msgid "Hubspot Manager"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.actions.act_window,name:hubspot_odoo_connector.hubspot_sync_history_action
+msgid "Hubspot Sync History"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields.selection,name:hubspot_odoo_connector.selection__hubspot_sync_history__sync_mode__hub_updated
+msgid "Hubspot Updated"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,field_description:hubspot_odoo_connector.field_crm_lead__id
+#: model:ir.model.fields,field_description:hubspot_odoo_connector.field_hubspot_connector__id
+#: model:ir.model.fields,field_description:hubspot_odoo_connector.field_hubspot_sync_history__id
+#: model:ir.model.fields,field_description:hubspot_odoo_connector.field_res_company__id
+#: model:ir.model.fields,field_description:hubspot_odoo_connector.field_res_partner__id
+msgid "ID"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,field_description:hubspot_odoo_connector.field_hubspot_connector__import_company
+msgid "Import Company"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,field_description:hubspot_odoo_connector.field_hubspot_connector__import_contacts
+msgid "Import Contacts"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,field_description:hubspot_odoo_connector.field_hubspot_connector__import_deals
+msgid "Import Deals"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields.selection,name:hubspot_odoo_connector.selection__hubspot_sync_history__sync_mode__import
+msgid "Imported"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model_terms:ir.ui.view,arch_db:hubspot_odoo_connector.hubspot_sync_history_view_form
+msgid "Job"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,help:hubspot_odoo_connector.field_hubspot_connector__hub_company_last_updated
+msgid "Last Hubspot Company Updated Time"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,help:hubspot_odoo_connector.field_hubspot_connector__hub_contact_last_updated
+msgid "Last Hubspot Contacts Updated Time"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,help:hubspot_odoo_connector.field_hubspot_connector__hub_deal_last_updated
+msgid "Last Hubspot Deal Updated Time"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,help:hubspot_odoo_connector.field_hubspot_connector__odoo_company_last_updated
+msgid "Last Odoo Company Updated Time"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,help:hubspot_odoo_connector.field_hubspot_connector__odoo_contact_last_updated
+msgid "Last Odoo Contacts Updated Time"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,help:hubspot_odoo_connector.field_hubspot_connector__odoo_deal_last_updated
+msgid "Last Odoo Deal Updated Time"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,field_description:hubspot_odoo_connector.field_hubspot_connector__write_uid
+#: model:ir.model.fields,field_description:hubspot_odoo_connector.field_hubspot_sync_history__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,field_description:hubspot_odoo_connector.field_hubspot_connector__write_date
+#: model:ir.model.fields,field_description:hubspot_odoo_connector.field_hubspot_sync_history__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model,name:hubspot_odoo_connector.model_crm_lead
+msgid "Lead"
+msgstr "Piste"
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,field_description:hubspot_odoo_connector.field_hubspot_sync_history__res_model_id
+msgid "Model"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#. odoo-python
+#: code:addons/hubspot_odoo_connector/models/hubspot_connector.py:0
+msgid "Network error connecting to HubSpot: %s"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#. odoo-python
+#: code:addons/hubspot_odoo_connector/models/hubspot_connector.py:0
+msgid "No owners found in HubSpot account"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,field_description:hubspot_odoo_connector.field_hubspot_connector__odoo_company_last_updated
+msgid "Odoo Company Updated"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,field_description:hubspot_odoo_connector.field_hubspot_connector__odoo_contact_last_updated
+msgid "Odoo Contacts Updated"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,field_description:hubspot_odoo_connector.field_hubspot_connector__odoo_deal_last_updated
+msgid "Odoo Deal Updated"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields.selection,name:hubspot_odoo_connector.selection__hubspot_sync_history__sync_mode__odoo_updated
+msgid "Odoo Updated"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model_terms:ir.actions.act_window,help:hubspot_odoo_connector.res_company_export_action
+msgid "Odoo helps you track all exported companies to Hubspot."
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model_terms:ir.actions.act_window,help:hubspot_odoo_connector.action_hubspot_contact_export
+msgid "Odoo helps you track all exported contacts to Hubspot."
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model_terms:ir.actions.act_window,help:hubspot_odoo_connector.hubspot_deals_export_action
+msgid "Odoo helps you track all exported leads from Hubspot."
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model_terms:ir.actions.act_window,help:hubspot_odoo_connector.hubspot_deals_import_action
+msgid "Odoo helps you track all exported leads to Hubspot."
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model_terms:ir.actions.act_window,help:hubspot_odoo_connector.res_company_import_action
+msgid "Odoo helps you track all imported companies from Hubspot."
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model_terms:ir.actions.act_window,help:hubspot_odoo_connector.action_hubspot_contact_import
+msgid "Odoo helps you track all imported contacts from Hubspot."
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.actions.act_window,name:hubspot_odoo_connector.hubspot_deals_export_action
+#: model:ir.actions.act_window,name:hubspot_odoo_connector.hubspot_deals_import_action
+msgid "Opportunities"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,field_description:hubspot_odoo_connector.field_hubspot_connector__owner_id
+msgid "Owner ID"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#. odoo-python
+#: code:addons/hubspot_odoo_connector/models/hubspot_connector.py:0
+msgid "Owner ID does not match any HubSpot owner"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,help:hubspot_odoo_connector.field_hubspot_connector__owner_id
+msgid "Owner ID of Hubspot account"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,help:hubspot_odoo_connector.field_hubspot_connector__access_key
+msgid "Private app key of hubspot account"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,field_description:hubspot_odoo_connector.field_hubspot_sync_history__error
+msgid "Reason"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,field_description:hubspot_odoo_connector.field_hubspot_sync_history__record_name
+msgid "Record Name"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,help:hubspot_odoo_connector.field_hubspot_connector__connection
+msgid "Shows connected to hubspot or nor"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,help:hubspot_odoo_connector.field_hubspot_connector__state
+msgid "Shows the connection is true or false"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,field_description:hubspot_odoo_connector.field_hubspot_connector__state
+msgid "State"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,field_description:hubspot_odoo_connector.field_hubspot_sync_history__state
+msgid "Status"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields.selection,name:hubspot_odoo_connector.selection__hubspot_sync_history__state__success
+msgid "Success"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model_terms:ir.ui.view,arch_db:hubspot_odoo_connector.hubspot_connector_view_form
+msgid "Sync Company"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model_terms:ir.ui.view,arch_db:hubspot_odoo_connector.hubspot_connector_view_form
+msgid "Sync Contacts"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,field_description:hubspot_odoo_connector.field_hubspot_sync_history__date
+msgid "Sync Date"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model_terms:ir.ui.view,arch_db:hubspot_odoo_connector.hubspot_connector_view_form
+msgid "Sync Deals"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model,name:hubspot_odoo_connector.model_hubspot_sync_history
+#: model:ir.ui.menu,name:hubspot_odoo_connector.hubspot_sync_history_menu_action
+msgid "Sync History"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,field_description:hubspot_odoo_connector.field_crm_lead__sync_mode
+#: model:ir.model.fields,field_description:hubspot_odoo_connector.field_hubspot_sync_history__sync_mode
+#: model:ir.model.fields,field_description:hubspot_odoo_connector.field_res_company__sync_mode
+#: model:ir.model.fields,field_description:hubspot_odoo_connector.field_res_partner__sync_mode
+#: model:ir.model.fields,field_description:hubspot_odoo_connector.field_res_users__sync_mode
+msgid "Sync Mode"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,help:hubspot_odoo_connector.field_crm_lead__sync_mode
+msgid "Sync mode for the record."
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,help:hubspot_odoo_connector.field_res_company__sync_mode
+msgid ""
+"Sync mode for the record. 'HS Imported' indicates the record was imported "
+"from Hubspot, while 'HS Exported' indicates the record was exported to "
+"Hubspot."
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,help:hubspot_odoo_connector.field_hubspot_sync_history__count
+msgid "The count associated with this record."
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,help:hubspot_odoo_connector.field_hubspot_sync_history__date
+msgid "The date of the synchronization for this record."
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,help:hubspot_odoo_connector.field_hubspot_sync_history__res_model_id
+msgid "The model associated with this record"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,help:hubspot_odoo_connector.field_hubspot_sync_history__error
+msgid ""
+"The reason for any errors or failures that occurred during synchronization."
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,help:hubspot_odoo_connector.field_hubspot_sync_history__state
+msgid "The status of the synchronization process."
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,help:hubspot_odoo_connector.field_hubspot_sync_history__sync_mode
+#: model:ir.model.fields,help:hubspot_odoo_connector.field_res_partner__sync_mode
+#: model:ir.model.fields,help:hubspot_odoo_connector.field_res_users__sync_mode
+msgid "The synchronization mode for the record."
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,help:hubspot_odoo_connector.field_hubspot_connector__company_last_exported
+#: model:ir.model.fields,help:hubspot_odoo_connector.field_hubspot_connector__contacts_last_exported
+#: model:ir.model.fields,help:hubspot_odoo_connector.field_hubspot_connector__deals_last_exported
+msgid "This is the last exported time"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,help:hubspot_odoo_connector.field_hubspot_connector__company_last_imported
+#: model:ir.model.fields,help:hubspot_odoo_connector.field_hubspot_connector__contacts_last_imported
+#: model:ir.model.fields,help:hubspot_odoo_connector.field_hubspot_connector__deals_last_imported
+msgid "This is the last imported time"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,help:hubspot_odoo_connector.field_hubspot_connector__export_company
+msgid "This will enable export of companies from Odoo to HubSpot"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,help:hubspot_odoo_connector.field_hubspot_connector__export_contacts
+msgid "This will enable export of contact from odoo to hubspot"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,help:hubspot_odoo_connector.field_hubspot_connector__export_deals
+msgid "This will enable export of deals from odoo to hubspot"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,help:hubspot_odoo_connector.field_hubspot_connector__import_company
+msgid "This will enable import of companiesfrom hubspot to odoo"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,help:hubspot_odoo_connector.field_hubspot_connector__import_contacts
+msgid "This will enable import of contact from hubspot to odoo"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,help:hubspot_odoo_connector.field_hubspot_connector__import_deals
+msgid "This will enable import of deals from hubspot to odoo"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,help:hubspot_odoo_connector.field_hubspot_connector__update_hub_company
+msgid "This will update company in hubspot from odoo data"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,help:hubspot_odoo_connector.field_hubspot_connector__update_odoo_company
+msgid "This will update company in odoofrom hubspot data"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,help:hubspot_odoo_connector.field_hubspot_connector__update_hub_contacts
+msgid "This will update contact in hubspot from odoo data"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,help:hubspot_odoo_connector.field_hubspot_connector__update_odoo_contacts
+msgid "This will update contact in odoo from hubspot data"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,help:hubspot_odoo_connector.field_hubspot_connector__update_hub_deals
+msgid "This will update deals in hubspot from odoo data"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,help:hubspot_odoo_connector.field_hubspot_connector__update_odoo_deals
+msgid "This will update deals in odoo from hubspot data"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,help:hubspot_odoo_connector.field_hubspot_sync_history__record_name
+msgid "To show unique record name"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,field_description:hubspot_odoo_connector.field_hubspot_connector__update_hub_company
+msgid "Update Hubspot Company"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,field_description:hubspot_odoo_connector.field_hubspot_connector__update_hub_contacts
+msgid "Update Hubspot Contacts"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,field_description:hubspot_odoo_connector.field_hubspot_connector__update_hub_deals
+msgid "Update Hubspot Deals"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,field_description:hubspot_odoo_connector.field_hubspot_connector__update_odoo_company
+msgid "Update Odoo Company"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,field_description:hubspot_odoo_connector.field_hubspot_connector__update_odoo_contacts
+msgid "Update Odoo Contacts"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,field_description:hubspot_odoo_connector.field_hubspot_connector__update_odoo_deals
+msgid "Update Odoo Deals"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model_terms:ir.ui.view,arch_db:hubspot_odoo_connector.hubspot_connector_view_form
+msgid "e.g. Hubspot Instance"
+msgstr ""
+
+#. module: hubspot_odoo_connector
+#: model:ir.model.fields,help:hubspot_odoo_connector.field_hubspot_connector__name
+msgid "name of the instance"
+msgstr ""
